@@ -46,7 +46,7 @@ nearest tied neighbour (see the docstring of `fsb/tables.py`). Seeds are derived
 each run's identifiers, so every run is reproducible on its own.
 
 ## Analyses added after the results were frozen (X5 to X11)
-`REVISION_PLAN.md` was committed and tagged `revision-plan-v1` (e856581, 23 November 2026) before any
+`REVISION_PLAN.md` was committed and tagged `revision-plan-v1` (c5beae9, 23 November 2026) before any
 of these analyses ran. Two amendments followed, each committed and tagged before the analysis it adds
 was run: `revision-plan-amendment-1` added X8c before the runs on the Apple M2 machine, and
 `revision-plan-amendment-2` (b676f81) added the size-matched control X11 after the result of X5 was
@@ -88,7 +88,7 @@ an Apple M2 MacBook Air.
 
 Tags: `plan-v1` (16d510d, analysis plan frozen before any run), `eff18ed`
 (methods, runner and analysis fixed before any run), `results-v1` (4e51919,
-frozen results), `paper-v1` (archived release), `revision-plan-v1` (e856581,
+frozen results), `paper-v1` (archived release), `revision-plan-v1` (c5beae9,
 plan of X5 to X10 frozen before they ran), `revision-plan-amendment-1`,
 `revision-results-v1`, `paper-v2` (archived release), `revision-plan-amendment-2`
 (b676f81, X11 specified before it ran), `revision-results-v2`, `paper-v3`
