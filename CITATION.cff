@@ -25,8 +25,8 @@ authors:
     affiliation: "School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, India"
 license: MIT
 doi: 10.5281/zenodo.23070324
-version: paper-v3
-date-released: "2026-11-24"
+version: paper-v4
+date-released: "2027-01-02"
 keywords:
   - feature selection
   - metaheuristics

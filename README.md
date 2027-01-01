@@ -14,7 +14,9 @@ Code, exact lookup tables and results for the accompanying manuscript.
 - `PLAN.md`: analysis plan frozen before any metaheuristic run (git tag `plan-v1`)
 - `results/`: run-level results (`runs.csv.gz`), summary statistics, `provenance.json`
 - `reports/`: table verification (`verification.csv`) and byte-for-byte reproducibility (`reproducibility.csv`)
-- `figures/`: all figures as vector PDF (fig2 to fig6 in the main text, figS1 to figS3 supplementary)
+- `Supplementary_Material.pdf`: supplementary material of the paper (Sections S1 to S3, Figs. S1 to S3,
+  Tables S1 to S27)
+- `figures/`: figures drawn by the pipeline as vector PDF; the paper redraws them and numbers them differently
 
 ## Reproduce
 Python 3.12 with the exact versions in `requirements.lock`:
@@ -75,8 +77,8 @@ the results. `CHECKSUMS.txt` lists SHA-256 values of the main result files.
 ## Availability
 
 Code, result files and the 18 data files of the suite: this repository, releases
-`paper-v1`, `paper-v2` and `paper-v3`, archived under the concept DOI https://doi.org/10.5281/zenodo.23070324 (MIT for code,
-CC BY 4.0 for result files and tables).
+`paper-v1` to `paper-v4`, archived under the concept DOI https://doi.org/10.5281/zenodo.23070324 (MIT for code,
+CC BY 4.0 for result files, tables and the supplementary material).
 
 The 120 exhaustive subset tables (91 MB uncompressed, 120 .npy arrays over
 12 datasets and 5 outer folds, validation and test) are deposited separately at
@@ -89,8 +91,9 @@ Tags: `plan-v1` (16d510d, analysis plan frozen before any run), `eff18ed`
 frozen results), `paper-v1` (archived release), `revision-plan-v1` (e856581,
 plan of X5 to X10 frozen before they ran), `revision-plan-amendment-1`,
 `revision-results-v1`, `paper-v2` (archived release), `revision-plan-amendment-2`
-(b676f81, X11 specified before it ran), `revision-results-v2`, and `paper-v3`
-(archived release that matches the manuscript).
+(b676f81, X11 specified before it ran), `revision-results-v2`, `paper-v3`
+(archived release), and `paper-v4` (archived release that matches the paper: code and results of
+`paper-v3`, with the supplementary material added).
 
 Data files in `data/raw` derive from the UCI Machine Learning Repository and are
 credited in DATA-ATTRIBUTION.md.
