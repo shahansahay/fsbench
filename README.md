@@ -49,7 +49,7 @@ each run's identifiers, so every run is reproducible on its own.
 `REVISION_PLAN.md` was committed and tagged `revision-plan-v1` (c5beae9, 23 November 2026) before any
 of these analyses ran. Two amendments followed, each committed and tagged before the analysis it adds
 was run: `revision-plan-amendment-1` added X8c before the runs on the Apple M2 machine, and
-`revision-plan-amendment-2` (b676f81) added the size-matched control X11 after the result of X5 was
+`revision-plan-amendment-2` (409d939) added the size-matched control X11 after the result of X5 was
 known. All of these analyses are exploratory. Their results are in `results/revision/`
 (`summary_revision.json` collects every number); X5 to X10 are tagged `revision-results-v1`, and X11
 and the Linux run of X8b are tagged `revision-results-v2`.
@@ -91,7 +91,7 @@ Tags: `plan-v1` (16d510d, analysis plan frozen before any run), `eff18ed`
 frozen results), `paper-v1` (archived release), `revision-plan-v1` (c5beae9,
 plan of X5 to X10 frozen before they ran), `revision-plan-amendment-1`,
 `revision-results-v1`, `paper-v2` (archived release), `revision-plan-amendment-2`
-(b676f81, X11 specified before it ran), `revision-results-v2`, `paper-v3`
+(409d939, X11 specified before it ran), `revision-results-v2`, `paper-v3`
 (archived release), and `paper-v4` (archived release that matches the paper: code and results of
 `paper-v3`, with the supplementary material added).
 
